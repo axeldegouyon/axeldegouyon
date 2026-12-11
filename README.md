@@ -1,8 +1,6 @@
-<h1 align="center">Hey, I'm Axel 👋</h1>
+<img src="profile.svg" alt="Axel de Gouyon" />
 
 <p align="center">
-  <b>I like building things that don't exist yet.</b>
-  <br>
   Founder at heart, developer by trade, and always curious about where tech is heading.
 </p>
 
