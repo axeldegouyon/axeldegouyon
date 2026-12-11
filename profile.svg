@@ -12,8 +12,9 @@
     </style>
   <defs>
     <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="100%" stop-color="#336677" />
+      <stop offset="0%" stop-color="#172554" />
+      <stop offset="50%" stop-color="#592C91" />
+      <stop offset="100%" stop-color="#D946A8" />
     </linearGradient>
   </defs>
 
