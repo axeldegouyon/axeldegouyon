@@ -1,11 +1,5 @@
 <img src="profile.svg" alt="Axel de Gouyon" />
 
-<p align="center">
-  Founder at heart, developer by trade, and always curious about where tech is heading.
-</p>
-
-<br>
-
 ### ⚡ What drives me
 
 - 🧠 I enjoy turning messy, real-world problems into products people can use
