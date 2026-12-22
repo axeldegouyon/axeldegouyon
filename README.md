@@ -2,9 +2,9 @@
 
 ### ⚡ What drives me
 
-- I enjoy turning messy, real-world problems into products people can use
+- I enjoy turning messy, real-world problems 🧩 into products people can actually use
 - I care about tech that makes a real difference in how people live and work 🌍
-- I'm fascinated by AI and automation, especially tools that save people time
+- I'm fascinated by AI 🤖 and automation, especially tools that save people time
 
 ---
 
