@@ -1,4 +1,4 @@
-<img src="profile.svg" alt="Axel de Gouyon" />
+<img src="rsrc/profile.svg" alt="Axel de Gouyon" />
 
 ### ⚡ What drives me
 
@@ -8,18 +8,11 @@
 
 ---
 
-### 🛠️ What I'm building right now
+### 🛠️ What I'm working on
 
 - **Escale**: an AI-powered ticket management system
-- **Sesamind**: a SaaS that finds and contacts companies for you
+- **Moduler**: the MedusaJS plugin
 - Usually a side experiment or two that grew bigger than planned
-
----
-
-### 🤝 Open to
-
-Building with motivated people, side projects, and talking through startup ideas.
-Feel free to reach out!
 
 <br>
 
